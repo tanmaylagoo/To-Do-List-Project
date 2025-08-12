@@ -1,0 +1,144 @@
+/* General page styles */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:black;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 24px;
+    color: whitesmoke;
+    letter-spacing: 2px;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+/* Week container layout */
+.week-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin: 32px auto;
+    max-width: 1200px;
+}
+
+/* Day list card styles */
+.day-list {
+    background: whitesmoke;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(44, 62, 80, 0.08);
+    padding: 24px 18px 18px 18px;
+    width: 270px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    transition: transform 0.1s;
+}
+
+.day-list:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 6px 24px rgba(44, 62, 80, 0.13);
+}
+
+
+.day-list h2 {
+    text-align: center;
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 8px 0;
+    border-radius: 8px;
+}
+
+
+.day-list:nth-child(1) h2 { background: black; color: #1976d2; } /* Monday */
+.day-list:nth-child(2) h2 { background: black; color: #c2185b; } /* Tuesday */
+.day-list:nth-child(3) h2 { background: black; color: #388e3c; } /* Wednesday */
+.day-list:nth-child(4) h2 { background: black; color: #f57c00; } /* Thursday */
+.day-list:nth-child(5) h2 { background: black; color: #7b1fa2; } /* Friday */
+.day-list:nth-child(6) h2 { background: black; color: #00897b; } /* Saturday */
+.day-list:nth-child(7) h2 { background: black; color: #d32f2f; } /* Sunday */
+
+/* Input and button styles */
+.input-container {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.input-container input[type="text"] {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #b0bec5;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.input-container input[type="text"]:focus {
+    border: 1.5px solid #1976d2;
+}
+
+.input-container button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.input-container button:hover {
+    background: #1565c0;
+}
+
+/* Task list styles */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    background: #f7fafc;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1rem;
+    transition: background 0.2s;
+    border-left: 4px solid #1976d2;
+}
+
+li.completed {
+    text-decoration: line-through;
+    color: #90a4ae;
+    background: #e3e3e3;
+    border-left: 4px solid #43a047;
+}
+
+li button {
+    background: #e57373;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+li button:hover {
+    background: #c62828;
+}
+
